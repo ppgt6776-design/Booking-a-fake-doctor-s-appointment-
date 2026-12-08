@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My doctor's appointment</title>
+    </head>
+    <body>
+
+
+        <h1>📝 My doctor's appointment</h1>
+        <p>Fill in the form below to book your appointment</p>
+        <hr>
+
+
+        <form>
+
+            <fieldset>
+
+                <legend>Personal details</legend>
+
+                <label>Your Name</label><br>
+                <input type="text" id="name" placeholder="Enter your full name">
+                <br><br>
+
+                <label>Patient ID</label><br>
+                <input type="password" id="pid" placeholder="Your secret ID"><br><br>
+
+                <label>Date of birth</label><br>
+                <input type="date" id="dob"><br>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Your visit</legend>
+
+                <label>Choose your doctor.</label><br>
+                <select id="doctor">
+                    <option value="ragesh">Dr. Ragesh Kumar -- General</option>
+                    <option value="suresh">Dr. Suresh Kumar -- Eye</option>
+                    <option value="Muskaan">Dr. Muskaan Shah -- Teeth</option>
+                    <option value="Ishaan">Dr. Ishaan Alva -- Full-body checkup</option>
+                </select><br><br>
+
+                <label>Choose your appointment date</label><br>
+                <input type="date" id="appointment"><br><br>
+
+                <label>Choose your appointment time</label><br>
+                <input type="time" id="time"><br><br>
+
+                <label>Any notes to the doctor</label><br>
+                <textarea id="notes" rows="3" cols="35" placeholder="eg. I have some concerns about my vision."></textarea><br><br>
+
+                <input type="submit" value="Book appointment">
+
+                <br><br>
+            </fieldset>
+        </form>
+    </body>
+</html>
